@@ -1,0 +1,18 @@
+0 verbose cli c:\nodejs\node.exe c:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.15.0
+2 info using node@v24.16.0
+3 silly config load:file:c:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:c:\Users\hphp\.npmrc
+5 silly config load:file:C:\Users\hphp\.npmrc
+6 silly config load:file:c:\nodejs\etc\npmrc
+7 verbose title npm config get prefix
+8 verbose argv "config" "get" "prefix"
+9 verbose logfile logs-max:10 dir:c:\Users\hphp\Desktop\portfolio\%LOCALAPPDATA%\npm-cache-new\_logs\2026-12-05T00_53_07_437Z-
+10 verbose logfile c:\Users\hphp\Desktop\portfolio\%LOCALAPPDATA%\npm-cache-new\_logs\2026-12-05T00_53_07_437Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd c:\Users\hphp\Desktop\portfolio
+13 verbose os Windows_NT 10.0.19045
+14 verbose node v24.16.0
+15 verbose npm  v11.15.0
+16 verbose exit 0
+17 info ok
